@@ -15,4 +15,4 @@ Auteur : Thomas Barrey
 
 ## Textes
 ### Accueil
-Bienvenue au Café du Coin…
+Bienvenue sur Coda Love
