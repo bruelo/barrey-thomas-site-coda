@@ -1,11 +1,281 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coda School</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodaLove · École supérieure du numérique</title>
+  <meta name="description" content="CodaLove, école supérieure du numérique : Bachelor et Mastère en développement, cybersécurité, IA et réseaux.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <p>Bienvenue sur Github Pages!</p>
+
+  <!-- Bandeau d'annonce -->
+  <div class="annonce">
+    <p>Journée portes ouvertes le samedi 23 janvier · <a href="#portes-ouvertes">Je m'inscris →</a></p>
+  </div>
+
+  <!-- En-tête -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">CodaLove<span>_</span></a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#ecole">L'école</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#admission">Admission</a></li>
+          <li><a href="#portes-ouvertes">Campus</a></li>
+        </ul>
+      </nav>
+
+      <a href="#candidater" class="bouton bouton-principal">Candidater</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="conteneur hero-contenu">
+        <div class="hero-texte">
+          <p class="badge">École supérieure du numérique</p>
+          <h1>Apprends à coder le monde <span class="accent">de demain.</span></h1>
+          <p class="hero-intro">
+            Du Bac+3 au Bac+5, des formations concrètes en développement, cybersécurité et IA,
+            avec des projets réels et des formateurs issus de l'entreprise.
+          </p>
+
+          <ul class="etiquettes">
+            <li>Développement</li>
+            <li>Cybersécurité</li>
+            <li>IA &amp; Data</li>
+            <li>Systèmes &amp; Réseaux</li>
+          </ul>
+
+          <div class="hero-boutons">
+            <a href="#candidater" class="bouton bouton-principal">Candidater</a>
+            <a href="#formations" class="bouton bouton-secondaire">Nos formations</a>
+          </div>
+        </div>
+    </section>
+
+    <!-- Chiffres clés -->
+    <section class="chiffres" aria-label="Chiffres clés">
+      <div class="conteneur grille-chiffres">
+        <div class="chiffre">
+          <p class="chiffre-valeur">93 %</p>
+          <p class="chiffre-legende">d'insertion professionnelle</p>
+        </div>
+        <div class="chiffre">
+          <p class="chiffre-valeur">250+</p>
+          <p class="chiffre-legende">entreprises partenaires</p>
+        </div>
+        <div class="chiffre">
+          <p class="chiffre-valeur">34 k€</p>
+          <p class="chiffre-legende">salaire moyen à la sortie</p>
+        </div>
+        <div class="chiffre">
+          <p class="chiffre-valeur">3</p>
+          <p class="chiffre-legende">campus en France</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pourquoi l'école -->
+    <section id="ecole" class="section">
+      <div class="conteneur">
+        <p class="surtitre">// pourquoi CodaLove ?</p>
+        <h2>Une école pensée pour faire, pas pour écouter</h2>
+
+        <ol class="piliers">
+          <li>
+            <span class="pilier-numero">// 01</span>
+            <h3>Des projets réels</h3>
+            <p>Chaque semestre, tu travailles sur la commande d'une vraie entreprise.</p>
+          </li>
+          <li>
+            <span class="pilier-numero">// 02</span>
+            <h3>Des formateurs du métier</h3>
+            <p>Développeurs, pentesteurs, data scientists : ils codent encore le reste de la semaine.</p>
+          </li>
+          <li>
+            <span class="pilier-numero">// 03</span>
+            <h3>L'alternance dès la 2e année</h3>
+            <p>Une formation financée et une première expérience sur ton CV.</p>
+          </li>
+          <li>
+            <span class="pilier-numero">// 04</span>
+            <h3>Des petites promos</h3>
+            <p>25 étudiants maximum par classe, pour que personne ne reste bloqué.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Formations -->
+    <section id="formations" class="section section-claire">
+      <div class="conteneur">
+        <p class="surtitre">// nos formations</p>
+        <h2>Trouve ta voie dans la tech</h2>
+
+        <div class="grille-cartes">
+          <article class="carte">
+            <div class="carte-image image-dev"></div>
+            <div class="carte-contenu">
+              <ul class="pastilles">
+                <li class="pastille">Bac+3</li>
+                <li class="pastille pastille-claire">Après le bac</li>
+              </ul>
+              <h3>Bachelor Développeur Web</h3>
+              <p>HTML, CSS, JavaScript, PHP et frameworks : conçois des sites et des applications de A à Z.</p>
+              <a href="#candidater" class="lien-fleche">Découvrir →</a>
+            </div>
+          </article>
+
+          <article class="carte">
+            <div class="carte-image image-cyber"></div>
+            <div class="carte-contenu">
+              <ul class="pastilles">
+                <li class="pastille">Bac+5</li>
+                <li class="pastille pastille-claire">Alternance</li>
+              </ul>
+              <h3>Mastère Cybersécurité</h3>
+              <p>Audit, tests d'intrusion et défense : protège les systèmes des entreprises.</p>
+              <a href="#candidater" class="lien-fleche">Découvrir →</a>
+            </div>
+          </article>
+
+          <article class="carte">
+            <div class="carte-image image-ia"></div>
+            <div class="carte-contenu">
+              <ul class="pastilles">
+                <li class="pastille">Bac+5</li>
+                <li class="pastille pastille-claire">Alternance</li>
+              </ul>
+              <h3>Mastère IA &amp; Data</h3>
+              <p>Collecte, analyse et modèles d'IA : transforme les données en décisions.</p>
+              <a href="#candidater" class="lien-fleche">Découvrir →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission -->
+    <section id="admission" class="section">
+      <div class="conteneur">
+        <p class="surtitre">// admission</p>
+        <h2>Rejoindre CodaLove en 4 étapes</h2>
+
+        <ol class="etapes">
+          <li>
+            <span class="etape-numero">1</span>
+            <h3>Candidature en ligne</h3>
+            <p>Un formulaire de 10 minutes, gratuit.</p>
+          </li>
+          <li>
+            <span class="etape-numero">2</span>
+            <h3>Test technique</h3>
+            <p>De la logique, pas besoin de savoir déjà coder.</p>
+          </li>
+          <li>
+            <span class="etape-numero">3</span>
+            <h3>Entretien</h3>
+            <p>On parle de ton projet et de ta motivation.</p>
+          </li>
+          <li>
+            <span class="etape-numero">4</span>
+            <h3>Réponse sous 48 h</h3>
+            <p>Et ta place est réservée.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Portes ouvertes -->
+    <section id="portes-ouvertes" class="section section-claire">
+      <div class="conteneur">
+        <p class="surtitre">// portes ouvertes</p>
+        <h2>Viens nous rencontrer sur un campus</h2>
+
+        <div class="grille-evenements">
+          <article class="evenement">
+            <p class="evenement-date"><span>23</span> janv.</p>
+            <div>
+              <h3>Campus d'Orléans</h3>
+              <p>10h – 17h · Visite, ateliers code et rencontre avec les étudiants</p>
+            </div>
+            <a href="#candidater" class="bouton bouton-secondaire-sombre">Participer</a>
+          </article>
+
+          <article class="evenement">
+            <p class="evenement-date"><span>30</span> janv.</p>
+            <div>
+              <h3>Campus de Tours</h3>
+              <p>10h – 17h · Visite, ateliers code et rencontre avec les étudiants</p>
+            </div>
+            <a href="#candidater" class="bouton bouton-secondaire-sombre">Participer</a>
+          </article>
+
+          <article class="evenement">
+            <p class="evenement-date"><span>06</span> févr.</p>
+            <div>
+              <h3>Campus de Blois</h3>
+              <p>10h – 17h · Visite, ateliers code et rencontre avec les étudiants</p>
+            </div>
+            <a href="#candidater" class="bouton bouton-secondaire-sombre">Participer</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appel à l'action final -->
+    <section id="candidater" class="appel">
+      <div class="conteneur appel-contenu">
+        <p class="badge">Rentrée septembre 2027</p>
+        <h2>Prêt à écrire ta première ligne de code chez nous ?</h2>
+        <div class="hero-boutons">
+          <a href="#" class="bouton bouton-principal">Candidater</a>
+          <a href="#" class="bouton bouton-secondaire">Télécharger la brochure</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied">
+    <div class="conteneur grille-pied">
+      <div>
+        <a href="index.html" class="logo">CodaLove<span>_</span></a>
+        <p>École supérieure du numérique.<br>Site fictif réalisé pour un exercice.</p>
+      </div>
+      <div>
+        <h3>L'école</h3>
+        <ul>
+          <li><a href="#ecole">Pourquoi Kernel</a></li>
+          <li><a href="#admission">Admission</a></li>
+          <li><a href="#portes-ouvertes">Portes ouvertes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Formations</h3>
+        <ul>
+          <li><a href="#formations">Bachelor Développeur Web</a></li>
+          <li><a href="#formations">Mastère Cybersécurité</a></li>
+          <li><a href="#formations">Mastère IA &amp; Data</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          12 rue de l'Exemple<br>45000 Orléans<br>
+          <a href="mailto:contact@codalove.fr">contact@codalove.fr</a>
+        </address>
+      </div>
+    </div>
+    <p class="copyright">© 2026 CodaLove · Mentions légales</p>
+  </footer>
+
 </body>
 </html>

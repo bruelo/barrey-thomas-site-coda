@@ -1,0 +1,569 @@
+/* =========================================================
+   Kernel · École supérieure du numérique (site fictif)
+   Feuille de style unique, sans framework
+   ========================================================= */
+
+/* ---------- 1. Variables : les couleurs et tailles du site ---------- */
+:root {
+  --sombre: #0e0f1a;        /* fond du hero et du pied de page */
+  --sombre-2: #181a2b;      /* cartes sur fond sombre */
+  --clair: #f6f6f9;         /* fond des sections claires */
+  --blanc: #ffffff;
+  --texte: #1c1d29;
+  --texte-doux: #5d6073;
+  --accent: #b94996;        /* vert-jaune « terminal » */
+  --violet: #6f5cff;        /* seconde couleur */
+  --bordure: #e2e3ea;
+
+  --police-titres: "Trebuchet MS", "Segoe UI", sans-serif;
+  --police-texte: "Segoe UI", Roboto, Arial, sans-serif;
+  --police-code: "Consolas", "Courier New", monospace;
+
+  --arrondi: 14px;
+  --largeur-max: 1150px;
+}
+
+/* ---------- 2. Remise à zéro légère ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--blanc);
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titres);
+  line-height: 1.15;
+  margin: 0 0 0.6em;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  max-width: 20ch;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: inherit;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Conteneur centré, réutilisé partout */
+.conteneur {
+  width: 90%;
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+}
+
+/* ---------- 3. Boutons et petits éléments ---------- */
+.bouton {
+  display: inline-block;
+  padding: 0.8em 1.6em;
+  border-radius: 999px;          /* forme « pilule » */
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.bouton:hover {
+  transform: translateY(-2px);
+}
+
+.bouton-principal {
+  background: var(--accent);
+  color: var(--clair);
+}
+
+.bouton-principal:hover {
+  background: var(--blanc);
+}
+
+.bouton-secondaire {
+  border-color: var(--blanc);
+  color: var(--blanc);
+}
+
+.bouton-secondaire:hover {
+  background: var(--blanc);
+  color: var(--sombre);
+}
+
+.bouton-secondaire-sombre {
+  border-color: var(--sombre);
+  color: var(--sombre);
+}
+
+.bouton-secondaire-sombre:hover {
+  background: var(--sombre);
+  color: var(--blanc);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.3em 0.9em;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--clair);
+  font-family: var(--police-code);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.surtitre {
+  font-family: var(--police-code);
+  color: var(--violet);
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+/* ---------- 4. Bandeau d'annonce ---------- */
+.annonce {
+  background: var(--violet);
+  color: var(--blanc);
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 0.5em 1em;
+}
+
+.annonce p {
+  margin: 0;
+}
+
+.annonce a {
+  font-weight: 700;
+}
+
+/* ---------- 5. En-tête ---------- */
+.entete {
+  background: var(--sombre);
+  color: var(--blanc);
+  position: sticky;              /* reste collé en haut au défilement */
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--sombre-2);
+}
+
+.entete-contenu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-family: var(--police-code);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--blanc);
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.menu ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover {
+  color: var(--accent);
+}
+
+/* ---------- 6. Hero ---------- */
+.hero {
+  background:
+    linear-gradient(rgba(14, 15, 26, 0.78), rgba(14, 15, 26, 0.78)),
+    url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=85") center / cover no-repeat,
+    var(--sombre);
+  color: var(--blanc);
+  padding: 5rem 0;
+}
+
+.hero-contenu {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  margin-top: 0.6em;
+}
+
+.hero-intro {
+  font-size: 1.15rem;
+  color: #c9cbdb;
+  max-width: 50ch;
+}
+
+.etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.etiquettes li {
+  background: var(--sombre-2);
+  border: 1px solid #2c2f47;
+  padding: 0.35em 0.9em;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.hero-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.c-gris { color: #6b6f8a; }
+.c-vert { color: var(--accent); }
+
+.curseur {
+  animation: clignote 1s steps(1) infinite;
+}
+
+@keyframes clignote {
+  50% { opacity: 0; }
+}
+
+/* ---------- 7. Chiffres clés ---------- */
+.chiffres {
+  background: var(--accent);
+  padding: 2.5rem 0;
+}
+
+.grille-chiffres {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+
+.chiffre-valeur {
+  font-family: var(--police-titres);
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--clair);
+}
+
+.chiffre-legende {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ---------- 8. Sections génériques ---------- */
+.section {
+  padding: 5rem 0;
+}
+
+.section-claire {
+  background: var(--clair);
+}
+
+/* Piliers numérotés « // 01 » */
+.piliers {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.piliers li {
+  border-top: 3px solid var(--sombre);
+  padding-top: 1.2rem;
+}
+
+.pilier-numero {
+  display: block;
+  font-family: var(--police-code);
+  color: var(--violet);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.piliers p {
+  color: var(--texte-doux);
+}
+
+/* ---------- 9. Cartes des formations ---------- */
+.grille-cartes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.carte {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(14, 15, 26, 0.12);
+}
+
+/* Images illustrant les formations */
+.carte-image {
+  height: 170px;
+}
+
+.image-dev   { background: var(--violet) url("https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80") center / cover no-repeat; }
+.image-cyber { background: var(--sombre) url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80") center / cover no-repeat; }
+.image-ia    { background: var(--accent) url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80") center / cover no-repeat; }
+
+.carte-contenu {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.carte-contenu p {
+  color: var(--texte-doux);
+  flex-grow: 1;               /* pousse le lien tout en bas de la carte */
+}
+
+.pastilles {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.pastille {
+  background: var(--sombre);
+  color: var(--blanc);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25em 0.8em;
+  border-radius: 999px;
+}
+
+.pastille-claire {
+  background: var(--clair);
+  color: var(--texte);
+  border: 1px solid var(--bordure);
+}
+
+.lien-fleche {
+  font-weight: 700;
+  color: var(--violet);
+  text-decoration: none;
+}
+
+.lien-fleche:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 10. Étapes d'admission ---------- */
+.etapes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.etape-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: var(--violet);
+  color: var(--blanc);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.etapes p {
+  color: var(--texte-doux);
+}
+
+/* ---------- 11. Portes ouvertes ---------- */
+.grille-evenements {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.evenement {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+  padding: 1.2rem 1.5rem;
+}
+
+.evenement > div {
+  flex-grow: 1;
+}
+
+.evenement h3 {
+  margin-bottom: 0.2em;
+}
+
+.evenement p {
+  margin: 0;
+  color: var(--texte-doux);
+}
+
+.evenement-date {
+  min-width: 80px;
+  text-align: center;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.evenement-date span {
+  display: block;
+  font-family: var(--police-titres);
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--violet);
+}
+
+/* ---------- 12. Appel à l'action final ---------- */
+.appel {
+  background:
+    radial-gradient(circle at 15% 80%, rgba(200, 245, 96, 0.2), transparent 40%),
+    var(--sombre);
+  color: var(--blanc);
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.appel-contenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.appel h2 {
+  margin-top: 1rem;
+  max-width: 22ch;
+}
+
+/* ---------- 13. Pied de page ---------- */
+.pied {
+  background: #08090f;
+  color: #a5a8bd;
+  padding: 4rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.grille-pied {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.pied h3 {
+  color: var(--blanc);
+  font-size: 1rem;
+}
+
+.pied li {
+  margin-bottom: 0.5em;
+}
+
+.pied a {
+  text-decoration: none;
+}
+
+.pied a:hover {
+  color: var(--accent);
+}
+
+.pied address {
+  font-style: normal;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #1e2033;
+  margin: 3rem 0 0;
+  padding-top: 1.5rem;
+  font-size: 0.85rem;
+}
+
+/* ---------- 14. Responsive : tablette ---------- */
+@media (max-width: 900px) {
+  .hero-contenu,
+  .grille-cartes {
+    grid-template-columns: 1fr;
+  }
+
+  .grille-chiffres,
+  .piliers,
+  .etapes,
+  .grille-pied {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- 15. Responsive : téléphone ---------- */
+@media (max-width: 600px) {
+  .menu {
+    display: none;             /* un menu « burger » demanderait du JavaScript */
+  }
+
+  .piliers,
+  .etapes,
+  .grille-pied {
+    grid-template-columns: 1fr;
+  }
+
+  .evenement {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+}
